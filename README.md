@@ -57,9 +57,9 @@ Take the wheel yourself, or set it to Auto and the mower clears the lawn, wins t
 
 Million Mow puts a garden of a million blades of grass on your stream and a mower in your hands. Drive it with the keyboard or a finger on your phone and a giant counter falls with every stripe you cut. Get it to zero, hold it there until the countdown runs out, and you win the round. A fresh lawn grows back for the next one.
 
-### Your mower grows
+### From a hand tool to a machine
 
-The mower gets bigger as the lawn gets shorter: a robot mower to start, then a ride-on, a cab tractor and a gang mower with five cutting heads. The garden is big: winding paths, flower beds, trees, a pond and a gazebo to mow around.
+You start with a grass trimmer in your hands, in first person. At 25% you unlock the push mower, at 50% a cab tractor, and at 75% a gang mower with five cutting heads. The row at the bottom shows which one is next and fills up as you get close. The garden is big: winding paths, flower beds, trees, a pond and a gazebo to mow around.
 
 ### Your chat picks a side
 
